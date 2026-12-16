@@ -1,0 +1,17 @@
+Code,Part Name,Material & Specification,Size (mm),Qty,Machining & Assembly Notes
+A,Top beam,"EU 8080 heavy 6063-T5/T6 black anodized, wall >= 3.0 mm, Slot 8",1920.0,1,90-degree square cuts (+/-0.5 mm); pre-load 17 T-nuts
+B,Vertical posts,"EU 8080 heavy 6063-T5/T6 black anodized, Slot 8",2060.0,2,90-degree square cuts (+/-0.5 mm); pre-load 20 T-nuts per post
+C,Foot base bars,"EU 8080 heavy 6063-T5/T6 black anodized, Slot 8",833.1,2,90-degree square cuts; flush with E tips; 12 T-nuts per foot
+D,Top diagonal braces,"EU 8080 heavy 6063-T5/T6 black anodized, Slot 8",652.1 L / 492.1 S,2,Mirrored 45-degree (+/-0.2 deg); leg 348.0 mm; 4 T-nuts each
+E,Bottom diagonal braces,"EU 8080 heavy 6063-T5/T6 black anodized, Slot 8",532.5 L / 372.5 S,4,Mirrored 45-degree (+/-0.2 deg); leg 263.4 mm; 4 T-nuts each
+F,90-degree double-slot gussets,"Die-cast black aluminum 8-hole gusset, 40 mm pitch, Slot 8 tabs",80 x 80 x 78,6,2 top + 4 base; 8 bolts each (48 total); 9 to 11 mm flange
+G,45-degree acute gussets,8080 45-degree 4-hole gusset (or 24 x 4040 45-degree 2-hole twin-mounted),85 x 85 x 78,12,12 acute corners; 4 bolts per corner (48 total); bolt >= 55 mm from tip
+H1,90-degree bracket bolts,Grade 10.9/8.8 black ISO 4762 socket head cap screw,M8 x 20,48,For 9 to 11 mm cast F flanges; protrusion <= 11.0 mm
+H2,45-degree bracket bolts,Grade 10.9/8.8 black ISO 4762 socket head cap screw,M8 x 16,48,For 6 to 8 mm extruded G flanges; prevents slot-floor bottoming
+H3,Bracket washer sets,Black carbon steel DIN 125 flat + DIN 127 spring lock washer,M8 (OD16 x 1.6),96,One flat washer plus one spring lock washer per bracket bolt
+N1,Heavy slide-in T-nuts,"Elongated carbon steel slide-in T-nut, 20 to 22 mm, Slot 8",M8 · Slot 8,105,96 bracket + 9 eye-bolt = 105 exact (order 115 for spares)
+J1,Forged eye bolts,304 stainless steel forged DIN 580 closed eye bolt (Slot 10 may use M10),M8 x 16-18,9,5 top + 4 post; >= 10 mm engagement; no bent-wire rings
+J2,Oversized fender washers,304 stainless steel DIN 9021 heavy fender washer,M8 (OD24 x 2.0),9,Bridges 8.2 mm slot lips to spread load and protect finish
+J3,Clocking shim pack,304 stainless steel precision shims (18 x 0.5 mm + 18 x 1.0 mm),M8 (OD18),1 set,Clocks all 9 eye bolts strictly vertical at full torque
+K,8080 square end caps,"Black PA66 nylon push-in cap with 4.0 mm flange, Slot 8",80 x 80 x 4,6,2 post tops + 4 foot ends; install last after all T-nuts
+P,Anti-slip base pads,70A EPDM/NBR rubber strip with 3M adhesive backing,825 x 76 x 3,2,Underside of both C feet; protects flooring and increases grip
