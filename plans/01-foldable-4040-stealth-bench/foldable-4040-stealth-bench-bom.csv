@@ -1,0 +1,48 @@
+﻿Frame & Tether Open Plan #01 — 4040 Extruded Aluminum Foldable Stealth Bench (Rev 2.0)
+License: CC BY-NC-SA 4.0 | Source: https://frameandtether.com/open-plans/foldable-4040-stealth-bench
+
+Part Code,Category,Part Name,Material / Spec,Cut / Size (mm),Qty,Unit,Machining / Assembly Notes
+A1,Aluminum Extrusion,Main longitudinal side rails,"4040 heavy-duty 6063-T5/T6, matte black anodized, wall >= 2.2 mm",1200,2,pcs,Square cut +/-0.5 mm; pre-load 18x M8 T-nuts per rail before capping
+A2,Aluminum Extrusion,Main frame transverse crossbars,4040 heavy-duty matte black anodized,260,3,pcs,"Mount between A1 rails at X = 60, 430, 1140 mm"
+A3,Aluminum Extrusion,Recessed central ladder-rack carrier,2020 matte black anodized aluminum,670,1,pc,"Span between A2 (X=430) and A2 (X=1140), flush with bottom of A1"
+B1,Aluminum Extrusion,Wide anti-tip foot base bars,4040 heavy-duty matte black anodized,560,2,pcs,Front and rear floor base; prevents lateral tipping under side load
+B2,Aluminum Extrusion,Vertical leg columns,4040 heavy-duty matte black anodized,300,4,pcs,Mount on B1 at L = 130 / 430 mm (300 mm center-to-center); top face bears directly under A1
+B3,Aluminum Extrusion,Leg frame upper tie bars,4040 heavy-duty matte black anodized,260,2,pcs,Mount between B2 columns 40 mm below top end of legs
+C1-BAR,Aluminum / Steel,Front ankle-roller bar,Dia 25 mm x 2.0 mm 304 stainless or black steel tube + M8 end plugs,420,1,pc,Mounts across front leg columns at H = 180 mm from floor
+C1-FOAM,Ergonomics,High-density NBR ankle roller pads,"Black closed-cell NBR foam, ID 24 mm x OD 80 mm",160,2,pcs,Slide onto outer ends of C1-BAR; removable for stealth mode
+C2-RACK,Laser-Cut Steel,Recessed 3-notch ladder rack plate,"6 mm Q235/304 black powder-coated steel, 3 semicircular valleys + 4 crests",340 x 36 x 6,1,pc,Bolts flush to A3 bottom edge; crest tops stay >= 20 mm below A1 top face
+C2-ARM,Laser-Cut Steel,Twin-strap backrest strut arm,2x flat steel straps (20x4 mm) + Dia 12 mm stainless cross-pin + pull-ring lock pin,260 (c-to-c),1,set,Total folded stack height = 16 mm (18 + 16 = 34 mm < 40 mm cavity)
+C2-BRKT,Laser-Cut Steel,Backrest top clevis pivot bracket,"4 mm black powder-coated steel U-bracket, 4x M6 mounting holes",90 x 50 x 32,1,pc,"Bolts to P1 underside at u = 360 mm, v = +/-18 mm via M6 T-nuts"
+D1,Laser-Cut Steel,Folding diagonal leg-lock braces,"5 mm black powder-coated steel flat bar, two Dia 8.5 mm holes",270 x 25 x 5 (240.0 c-to-c),4,pcs,Lower pivot on B2 (H=150); upper star-knob lock on A1 (X=269.5 / 930.5)
+T1,Sheet Metal,Concealed under-seat storage tray,1.5 mm black powder-coated steel or aluminum pan with side flanges,310 x 250 x 35,1,pc,Rests inside rear frame bay (X = 80..410 mm) underneath magnetic seat P2
+P1,Upholstery,Tiltable backrest cushion assembly,18 mm birch plywood + 50 mm 45D foam + matte black microfiber leather,720 x 340 x 68,1,pc,Pre-install M6 pronged T-nuts from plywood back before upholstering
+P2,Upholstery,Removable magnetic seat cushion,18 mm birch plywood + 50 mm 45D foam + matte black microfiber leather,400 x 340 x 68,1,pc,Mounts at X = 20..420 mm with 4x recessed neodymium magnets for silent tray access
+HW-CORN40,Structural Hardware,4040 heavy-duty die-cast corner gussets,Black anodized cast aluminum 4040 corner brackets + M8x16 bolts,40 x 40,24,sets,12x for main frame A1/A2 + 12x for leg frames B1/B2/B3
+HW-CORN20,Structural Hardware,2020 corner gussets for A3 carrier,Black anodized 2020 corner brackets + M5/M6 bolts,20 x 20,4,sets,Secures A3 carrier to inner faces of A2 crossbars
+HW-HINGE,Structural Hardware,4040 heavy-duty folding butt hinges,"Zinc-alloy / steel 4040 hinges, black finish",40 x 40,4,pcs,Mount on inner faces of A1/B2 at X = 120 and X = 1080 mm
+HW-BACKH,Structural Hardware,3-inch stainless backrest hinges,"304 stainless steel heavy-duty butt hinges, 3.0 mm leaf, matte black",75 x 50 x 3,2,pcs,Connects P1 rear edge to A2 crossbar at X = 440 mm
+HW-TNUT,Fasteners,Elongated M8 T-slot sliding nuts,"Carbon steel, nickel/black plated, 20 mm length (Slot 8)",M8 x 20,52,pcs,36x pre-loaded into A1 rails + 16x for leg frames and anchors
+HW-KNOB,Fasteners,M8 star-grip locking knobs,Black nylon star knob + M8x25 stainless stud + washer,M8 x 25,4,pcs,Tool-free upper lock for D1 braces; loosen 2 turns to fold legs flat
+HW-BOLT,Fasteners,M8 & M6 Grade 8.8/10.9 hex socket bolts,Black oxide / 304 stainless ISO 4762 + spring/nylon washers,M8x16 / M8x25 / M6x20,1,kit,Includes 4x M8 nylon locknuts + shoulder sleeves for D1 lower pivots
+HW-EYE,Anchor Hardware,Forged M8 lifting eye bolts (DIN 580),"304 stainless steel, thread engagement >= 10 mm + nylon washer",M8,8,pcs,4x on A1 outer rails + 4x on B1 wide foot ends (L = 35 / 525 mm)
+HW-MAG,Stealth Hardware,Countersunk neodymium magnets + strike plates,N52 Dia 20 x 4 mm countersunk magnets + steel washers,Dia 20 x 4,4,sets,Retains P2 seat pad silently without latches
+HW-FOOT,Floor Protection,Articulating rubber leveling feet,M8 threaded stem + Dia 40 mm non-marking rubber base,M8 x 40,4,pcs,Mount beneath B1 ends at L = 40 / 520 mm
+HW-TRIM,Safety Trim,8 mm PVC T-slot covers + 4040 end caps,Matte black soft PVC slot strip (6 m) + 10x 4040 nylon end caps,Slot 8 / 40x40,1,kit,Cap all 10 exposed extrusion ends and cover all skin-contact slots
+
+"MACHINING & HOLE COORDINATES (mm, Tolerance +/-1.0 mm)"
+Component,Axis / Reference,Exact Coordinates (mm),Fastener / Feature,Engineering Function
+A1 Main Rails (x2),X from rear end (0..1200),"X = 60, 430, 1140",Inner slot: A2 crossbars (6x M8 T-nuts),Defines main frame bays and 340 mm outer width
+A1 Main Rails (x2),X from rear end (0..1200),"X = 150, 350",Inner slot: T1 tray flanges (2x M8 T-nuts),Suspends concealed storage tray inside rear bay
+A1 Main Rails (x2),X from rear end (0..1200),"X = 120, 1080",Bottom slot: 4040 folding hinges (4x M8),Allows both leg frames to fold inward cleanly
+A1 Main Rails (x2),X from rear end (0..1200),"X = 269.5, 930.5",Outer slot: D1 star-knob locks (2x M8),Locks 240.0 mm D1 brace at exact 45 deg triangle
+A1 Main Rails (x2),X from rear end (0..1200),"X = 300, 860 (adjustable)",Outer slot: DIN 580 M8 eye bolts (2x M8),High anchor points; tighten onto 20 mm T-nuts
+A1 Main Rails (x2),X from rear end (0..1200),"X = 100, 340",Top slot: magnetic strike plates (2x M6/M8),Holds removable P2 seat pad flush
+A3 Central Carrier,Z vertical height inside A1,Bottom flush with A1 bottom (-40 mm),2020 brackets to A2 (X=430 & X=1140),Creates 40 mm recessed cavity; crest tops >= 20 mm below A1 top
+C2 Ladder Rack,X along A3 carrier,"Notch valleys at X = 640 (45°), 740 (30°), 840 (15°)",Bolted to A3 side slot (M5/M6),Engages Dia 12 mm stainless pin; 6 mm clearance when flat
+B1 Wide Foot Bars (x2),L from left end (0..560),"L = 130, 430 (center-to-center 300)",Top slot: B2 leg columns + corner gussets,Aligns legs squarely beneath A1 rails (340 mm outer)
+B1 Wide Foot Bars (x2),L from left end (0..560),"L = 40, 520",Bottom slot: M8 rubber leveling feet,Wide 480 mm stance prevents tipping
+B1 Wide Foot Bars (x2),L from left end (0..560),"L = 35, 525",Top slot: low M8 eye bolts,Low ankle/restraint anchor points
+B2 Leg Columns (x4),H from B1 top face (0..300),H = 150 (outer slot),M8x25 bolt + shoulder sleeve + locknut,Lower pivot for D1 diagonal brace
+B2 Leg Columns (x4),H from B1 top face (0..300),H = 260 (inner slot),B3 tie bar + corner gussets,Rigid portal frame; keeps top 40 mm clear for hinge
+P1 Backrest Board,"Local (u from rear edge, v from center)","u = 360, v = +/-18",4x M6 pronged T-nuts + C2-BRKT,Centers 16 mm twin-strap arm directly over A3 rack
+P1 Backrest Board,"Local (u from rear edge, v from center)","u = 18, v = +/-100",2x 3-inch stainless hinges to A2 (X=440),Zero-bind pivot line between P1 and P2
