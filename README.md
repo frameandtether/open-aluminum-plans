@@ -1,5 +1,7 @@
 # Open Aluminum Engineering Plans — Frame & Tether
 
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312597.svg)](https://doi.org/10.5281/zenodo.25312597) [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 Free, fabrication-ready **4040 and 8080 extruded-aluminum engineering plans** published by [Frame & Tether](https://frameandtether.com/open-plans) under **CC BY-NC-SA 4.0** for personal DIY builds.
 
 Every open plan in this repository includes:
