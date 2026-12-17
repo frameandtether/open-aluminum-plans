@@ -1,8 +1,5 @@
 # Open Aluminum Engineering Plans — Frame & Tether
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312597.svg)](https://doi.org/10.5281/zenodo.25312597) [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
-
-
 Free, fabrication-ready **4040 and 8080 extruded-aluminum engineering plans** published by [Frame & Tether](https://frameandtether.com/open-plans) under **CC BY-NC-SA 4.0** for personal DIY builds.
 
 Every open plan in this repository includes:
@@ -62,9 +59,24 @@ Both open plans (all BOM rows, millimeter coordinates, assembly steps, and direc
 
 ---
 
-## Custom Studio Fabrication
+## Custom Studio Fabrication & Reference Specifications
 
-Prefer not to source laser-cut steel racks, precision mitered 8080 extrusions, custom anodizing, or leather upholstery yourself? Request a custom quote with your room dimensions and preferred finish at [https://frameandtether.com/contact](https://frameandtether.com/contact?type=defined#inquiry).
+Prefer not to source laser-cut steel racks, precision mitered 8080 extrusions, custom anodizing, or leather upholstery yourself? Frame & Tether coordinates made-to-order commissions in **6063-T5/T6 extruded aluminum** through partner workshops in Foshan with neutral discreet shipping worldwide.
+
+| Studio Design | Buyer Category & Type | Reference Size (As Shown) | Extruded-Aluminum Profile System | Spec & Markdown |
+|---|---|---|---|---|
+| [**Arched upholstered bench**](https://frameandtether.com/products/arched-upholstered-bench) | Discreet Custom Aluminum Spanking Bench & Bedroom Bondage Bench | `1320 × 440 × 520 mm` | EU 4040 heavy 6063-T5/T6 (wall ≥ 2.0 mm), clear satin anodized or powder-coated | [Web](https://frameandtether.com/products/arched-upholstered-bench) · [`.md`](https://frameandtether.com/products/arched-upholstered-bench.md) |
+| [**Sectioned upholstered bench**](https://frameandtether.com/products/sectioned-upholstered-bench) | Custom Extruded-Aluminum Bondage Bench & Modular BDSM Restraint Bench | `1680 × 480 × 500 mm` | EU 4040 / 4080 heavy 6063-T5/T6 (wall ≥ 2.2 mm), matte black anodized or powder-coated | [Web](https://frameandtether.com/products/sectioned-upholstered-bench) · [`.md`](https://frameandtether.com/products/sectioned-upholstered-bench.md) |
+| [**Burgundy upholstered chair**](https://frameandtether.com/products/burgundy-upholstered-chair) | Discreet D/s Throne Chair & BDSM Armchair with Concealed Cuff Drawer | `720 × 680 × 860 mm` (seat `540 W / 450 H mm`) | EU 4040 precision 6063-T5/T6 (wall ≥ 2.0 mm), brushed silver anodized or dark finish | [Web](https://frameandtether.com/products/burgundy-upholstered-chair) · [`.md`](https://frameandtether.com/products/burgundy-upholstered-chair.md) |
+| [**Inset-cushion stool**](https://frameandtether.com/products/inset-cushion-stool) | Discreet Custom Aluminum Queening Stool & Removable-Insert Dressing Stool | `460 × 460 × 470 mm` (insert `Ø 240 mm`) | EU 3030 / 4040 6063-T5/T6 (wall ≥ 2.0 mm), satin silver anodized or powder-coated | [Web](https://frameandtether.com/products/inset-cushion-stool) · [`.md`](https://frameandtether.com/products/inset-cushion-stool.md) |
+| [**Aluminum canopy bed**](https://frameandtether.com/products/canopy-bed) | Custom Aluminum Bondage Canopy Bed & Four-Poster BDSM Restraint Bed | `2160 × 1720 × 2120 mm` (`1600 × 2000` mattress ref) | EU 4080 / 8080 heavy 6063-T5/T6 (wall ≥ 2.5–3.0 mm), matte black anodized | [Web](https://frameandtether.com/products/canopy-bed) · [`.md`](https://frameandtether.com/products/canopy-bed.md) |
+| [**Freestanding furniture frame**](https://frameandtether.com/products/freestanding-frame) | Freestanding Aluminum Bondage Frame & Modular BDSM Sling Rig | `2080 × 900 × 2140 mm` | EU 8080 heavy 6063-T5/T6 double-slot (wall ≥ 3.0 mm) with gusseted feet | [Web](https://frameandtether.com/products/freestanding-frame) · [`.md`](https://frameandtether.com/products/freestanding-frame.md) |
+| [**Suspended daybed**](https://frameandtether.com/products/suspended-daybed) | Custom Aluminum Suspended BDSM Daybed & Architectural Bondage Lounge Frame | `2140 × 1060 × 2180 mm` | EU 6060 / 8080 heavy 6063-T5/T6 (wall ≥ 2.5–3.0 mm), dark anodized or powder coat | [Web](https://frameandtether.com/products/suspended-daybed) · [`.md`](https://frameandtether.com/products/suspended-daybed.md) |
+| [**Full-length storage mirror**](https://frameandtether.com/products/full-length-storage-mirror) | Discreet Hidden BDSM Storage Mirror & Concealed Restraint Harness Cabinet | `620 × 460 × 1780 mm` | EU 4040 6063-T5/T6 dark anodized perimeter & anti-tip foot base with safety-backed mirror | [Web](https://frameandtether.com/products/full-length-storage-mirror) · [`.md`](https://frameandtether.com/products/full-length-storage-mirror.md) |
+| [**Red-top low table**](https://frameandtether.com/products/red-top-low-table) | Discreet Bondage Coffee Table in Custom Extruded Aluminum | `1200 × 640 × 380 mm` | EU 4040 heavy 6063-T5/T6 matte black anodized chassis with recessed under-rail rings | [Web](https://frameandtether.com/products/red-top-low-table) · [`.md`](https://frameandtether.com/products/red-top-low-table.md) |
+| [**Tabletop brass bell**](https://frameandtether.com/products/tabletop-brass-bell) | Custom D/s Ritual Brass Bell & BDSM Service Bell on Aluminum Stand | `220 × 120 × 260 mm` | Compact EU 2020 / 3030 6063-T5 dark anodized stand with machined/cast brass bell | [Web](https://frameandtether.com/products/tabletop-brass-bell) · [`.md`](https://frameandtether.com/products/tabletop-brass-bell.md) |
+
+> *Reference sizes show illustrative studio rendering dimensions; final dimensions are confirmed on the approved 2D/3D drawing. Request a custom quote at [https://frameandtether.com/contact](https://frameandtether.com/contact?type=defined#inquiry) or browse the full [Design Gallery](https://frameandtether.com/products).*
 
 ## License & Safety Disclaimer
 
