@@ -1,0 +1,46 @@
+{
+  "title": "Frame & Tether Open Aluminum Engineering Plans (4040 Stealth Bench & 8080 9-Ring Portal Gantry)",
+  "upload_type": "other",
+  "description": "Free, fabrication-ready 4040 and 8080 extruded-aluminum engineering plans published by Frame & Tether Studio under CC BY-NC-SA 4.0. Includes complete extrusion cut lists and BOMs (CSV/XLSX), 2x6000 mm back-to-back 45-degree stock nesting plan, 105-T-nut slot-by-slot preload map, split M8x20/M8x16 bolt-depth stack-up checks, millimeter hole and miter coordinates, orthographic drawings, and printable multi-page PDF assembly manuals.",
+  "creators": [
+    {
+      "name": "Frame & Tether Studio",
+      "affiliation": "Frame & Tether (https://frameandtether.com)"
+    }
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "keywords": [
+    "extruded aluminum",
+    "8080 aluminum profile",
+    "4040 aluminum profile",
+    "T-slot frame",
+    "open hardware",
+    "CAD blueprint",
+    "mechanical engineering",
+    "modular furniture",
+    "stock nesting",
+    "bill of materials"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://frameandtether.com/open-plans",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://frameandtether.com/open-plans/foldable-4040-stealth-bench",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://frameandtether.com/open-plans/8080-9-ring-portal-gantry",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/frameandtether/frame-and-tether-mcp",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
