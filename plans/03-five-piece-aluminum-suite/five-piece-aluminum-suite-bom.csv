@@ -1,0 +1,48 @@
+﻿Piece,Code,Component,Specification,Cut / size,Quantity,Notes
+F01,F01-A,Lower full-length base rails,"EU 4040 heavy black, wall ≥2.2 mm, Slot 8",1160.0 mm,2,Continuous from front 40 mm cube to rear (40+1160 = 1200 mm)
+F01,F01-B,Shin-pad support rails (outer+inner),"EU 4040 heavy black, Slot 8",640.0 mm,4,"Two outer and two inner rails, 140 mm apart, under the 200 mm pads."
+F01,F01-C,Mid & rear vertical legs,"EU 4040 heavy black, Slot 8",392.0 mm,4,40 + 392 + 40 = 472 mm. Add 68 mm upholstery for an overall height of 540 mm.
+F01,F01-D,Front vertical risers,"EU 4040 heavy black, Slot 8",140.0 mm,2,Between front bottom & top 3-way cubes (40+140+40 = 220 mm)
+F01,F01-E,Saddle top & mid side rails,"EU 4040 heavy black, Slot 8",440.0 mm,4,2 upper saddle side rails + 2 mid-height side tie rails
+F01,F01-F,Transverse crossbars,"EU 4040 heavy black, Slot 8",480.0 mm,7,4 floor + 1 front-top + 2 top saddle (40+480+40 = 560.0 mm wide)
+F01,F01-K,Angled knee-bolster struts,"EU 4040 black, 45° mitered lower end",240.0 mm,2,45° risers from mid cross-frame up to angled knee bolsters
+F01,CONN-3WAY,4040 3-Way Corner Cubes,Die-cast black aluminum 40×40×40 mm + cover cap,40×40×40 mm,8,4 front corners + 4 top saddle corners (M8 end-tap core bores)
+F01,CONN-XPLT,4040 5-Hole Cross-Plates,"6 mm black anodized aluminum/steel, 40 mm pitch",120×120×6 mm,2,Outer mid-height 4-way junctions (F01-B × F01-C × F01-E)
+F01,CONN-TPLT,4040 5-Hole T-Plates,"6 mm black anodized aluminum/steel, 40 mm pitch",120×80×6 mm,4,2× rear-mid T-joints + 2× lower-mid leg-to-base T-joints
+F01,CONN-LPLT,4040 5-Hole L-Plates,"6 mm black anodized aluminum/steel, 40 mm pitch",120×120×6 mm,2,Rear-bottom corners locking rear F01-C onto continuous F01-A
+F01,CONN-GUS90,4040 Cast 90° Gussets,Die-cast black aluminum w/ Slot-8 tabs,40×40×38 mm,28,20 for crossbars/frame + 8 for the 2 inner shin rails F01-B
+F01,CONN-GUS45,4040 45° Angle Brackets,Extruded black 4040 45° bracket,45° · 4040,4,Base of both F01-K knee-bolster struts (2 per strut)
+F01,HW-TNUT,Elongated M8 T-Slot Nuts,"20 mm carbon steel slide-in T-nut, EU Slot 8",M8 · Slot 8,104 (115),"10 X-plt + 20 T-plt + 10 L-plt + 56 gussets + 8 45° = 104 exact Use 104, allow 115 for purchasing."
+F01,HW-M8-16,Socket Head Cap Screws,ISO 4762 Grade 10.9 black oxide + DIN 125 washers,M8 × 16,104 (115),"Confirm bolt engagement with the actual plate and slot stack before ordering. Use 104, allow 115 for purchasing."
+F01,HW-M8-CSK,3-Way Cube End-Tap Bolts,ISO 10642 black countersunk M8×25,M8 × 25 CSK,24,3 bolts per 3-way cube (tap profile center bores M8×25 deep)
+F01,F01-P1,Contoured H-saddle cushion,18 mm ply + 50 mm 50D foam + black leather + red piping,560×540×68 mm,1,Bolts to top saddle rails via 6× M6×25 + M6 pronged T-nuts
+F01,F01-P2,Parallel shin pads (L/R),18 mm ply + 50 mm 45D foam + black leather + red piping,640×200×68 mm,2,Dual-rail support (160 mm center gap). 8× M6×25 + pronged nuts
+F01,F01-P3,Angled knee bolsters (L/R),18 mm ply + 45 mm 45D foam + black leather + red piping,240×180×63 mm,2,Bolts to F01-K top ends via 40×80 L-plates + M6 pronged nuts
+F12,F12-A,Base side rails,"EU 4040 heavy black, Slot 8",1100 mm,2,
+F12,F12-B,Base + portal crossbeams,"EU 4040 heavy black, Slot 8",760 mm,4,
+F12,F12-C,Vertical portal posts,"EU 4040 heavy black, Slot 8",880 mm,2,
+F12,F12-D,Bench cushion subframe rails,"EU 4040 heavy black, Slot 8",1020 mm,2,
+F12,F12-PLT,6 mm 5-Hole L-Plates,"Black steel/alu, bolts centered on T-slot",120×120×6 mm,4,
+F12,F12-GUS,4040 Cast 90° Gussets,"Die-cast black aluminum, Slot 8",40×40×38 mm,16,
+F12,F12-PAD,Upholstered bench pad,18 mm ply + 50 mm 45D foam + black leather,920×320×68 mm,1,
+F12,F12-CUFF,Leather cuffs + 4× M8×14 DIN 580,2× Ø110 mm + 2× Ø65 mm + OD24 washers,Set of 4,1 set,
+F12,F12-HW,Fasteners & trim,"62 exact (order 70) M8 T-nuts, 52 exact (order 60) M8×16, 6× M6×25+pronged nuts, 6× caps, 6× feet",Complete kit,1 kit,Confirm the hardware count against the final joint layout before purchase.
+F07,F07-A,Continuous diagonal beam,"EU 4080 heavy black, Slot 8",2150.0 mm,1,
+F07,F07-B,Split diagonal arms (90° square cut),"EU 4080 heavy black, Slot 8 (tucked under hub plates)",1020.0 mm,2,
+F07,F07-HUB,Center diamond hub plates,6 mm black steel (front + back pair),220×220×6 mm,2,
+F07,F07-PLT,Corner wall-anchor plates,"8 mm black steel, 4× Ø11 mm holes",180×180×8 mm,4,
+F07,F07-CUFF,Heavy leather cuff straps,4× leather cuffs w/ buckles & D-rings,Set of 4,1 set,
+F07,F07-HW,Structural fasteners,"16× M10×80 anchors, 8× M8×65 Gr 10.9 + nyloc nuts, 16× M8×20, 16× M8 T-nuts, 4× 4080 caps",Complete kit,1 kit,"Reference only. Have the wall, fixings and hub reviewed for the intended loads."
+F06,F06-A,Vertical corner posts,"EU 3030 black, Slot 8",2040.0 mm,4,
+F06,F06-B,Front/rear horizontal rails,EU 3030 black (6 levels × 2),840.0 mm,12,
+F06,F06-C,Side depth rails,EU 3030 black (6 levels × 2),360.0 mm,12,
+F06,F06-CONN,3030 Connectors,8× 3030 3-way cubes + 24× M6×20 CSK + 32× 3030 cast 90° gussets + 72× M6 T-nuts & M6×12,3030 Slot-8,1 kit,Confirm anti-tip fittings separately. The manual also specifies two upper wall brackets.
+F06,F06-WOOD,"Walnut shelves, drawers & divider","5× 18 mm shelves (838×358), 1× 18 mm divider, 2× drawers (385×340×180) + 350 mm slides, 6 mm back",Walnut,1 set,
+F06,F06-LED,2700K LED & hanging rod,5× 820 mm black diffuser channels + 24V COB + 60W PSU + Ø16 rod + 8× hooks,24V 2700K,1 kit,
+F08,F08-A,Front arm legs,"EU 4040 heavy black, Slot 8 (540+40 cube = 580 arm H)",540.0 mm,2,
+F08,F08-B,Rear full-height spine posts,"EU 4040 heavy black, Slot 8",940.0 mm,2,
+F08,F08-C,Side depth rails,"EU 4040 heavy black, Slot 8 (40+660+40 = 740 frame D)",660.0 mm,4,
+F08,F08-D,Seat & back crossbars,EU 4040 heavy black (40+680+40 = 760 frame W. 830 w/ pads),680.0 mm,5,
+F08,F08-X,Side X-brace diagonals,2× 760 mm + 4× 340 mm (37.1°/52.9° miters) + 2× 4 mm X-plates,EU 4040,1 set,Confirm diagonal lengths and end treatment on a full-size template before cutting.
+F08,F08-CONN,Real 4040 Connector Kit,"4× 3-way cubes + 12× M8×25 CSK, 24× 90° gussets, 8× adjustable angle brackets, 80× M8 T-nuts, 72× M8×16",4040 Slot-8,1 kit,
+F08,F08-CUSH,Leather cushions & harness,"Seat, backrest, 2× arm pads (black leather + 45D foam) + 4× D-ring plates + harness",Complete set,1 set,

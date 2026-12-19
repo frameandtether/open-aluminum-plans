@@ -1,7 +1,7 @@
 {
-  "title": "Frame & Tether Open Aluminum Engineering Plans (4040 Stealth Bench & 8080 9-Ring Portal Gantry)",
+  "title": "Frame & Tether Open Aluminum Engineering Plans — Folding Bench, Portal Gantry and Five-Piece Suite",
   "upload_type": "other",
-  "description": "Free, fabrication-ready 4040 and 8080 extruded-aluminum engineering plans published by Frame & Tether Studio under CC BY-NC-SA 4.0. Includes complete extrusion cut lists and BOMs (CSV/XLSX), 2x6000 mm back-to-back 45-degree stock nesting plan, 105-T-nut slot-by-slot preload map, split M8x20/M8x16 bolt-depth stack-up checks, millimeter hole and miter coordinates, orthographic drawings, and printable multi-page PDF assembly manuals.",
+  "description": "Three design packages for T-slot aluminum furniture and frames. The 4040 folding bench and the 8080 portal gantry are joined by a five-piece suite using 3030, 4040 and 4080 profiles. The suite includes a 47-row bill of materials grouped by piece, a workbook, a PDF manual, ten renderings and two technical illustrations. The four assembly stages cover the split bench. No load rating is provided for the suite. See the individual plans for dimensions and review requirements.",
   "creators": [
     {
       "name": "Frame & Tether Studio",
@@ -34,6 +34,11 @@
     },
     {
       "identifier": "https://frameandtether.com/open-plans/8080-9-ring-portal-gantry",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://frameandtether.com/open-plans/five-piece-aluminum-suite",
       "relation": "isDocumentedBy",
       "scheme": "url"
     },
