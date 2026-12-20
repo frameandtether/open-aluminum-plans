@@ -1,7 +1,7 @@
 {
-  "title": "Frame & Tether Open Aluminum Engineering Plans — Folding Bench, Portal Gantry and Five-Piece Suite",
+  "title": "Frame & Tether Open Aluminum Engineering Plans — Folding Bench, Portal Gantry, Five-Piece Suite and Concealed-Drawer Armchair",
   "upload_type": "other",
-  "description": "Three design packages for T-slot aluminum furniture and frames. The 4040 folding bench and the 8080 portal gantry are joined by a five-piece suite using 3030, 4040 and 4080 profiles. The suite includes a 47-row bill of materials grouped by piece, a workbook, a PDF manual, ten renderings and two technical illustrations. The four assembly stages cover the split bench. No load rating is provided for the suite. See the individual plans for dimensions and review requirements.",
+  "description": "Four T-slot aluminum design packages with illustrated manuals, parts lists and design renderings. Plan 04 adds an armchair with concealed storage, a 500 mm drawer stroke, a 26-row parts list and three DXF drawings. Check the hardware and stability independently before fabrication. No tested load rating is provided for the chair.",
   "creators": [
     {
       "name": "Frame & Tether Studio",
@@ -39,6 +39,11 @@
     },
     {
       "identifier": "https://frameandtether.com/open-plans/five-piece-aluminum-suite",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://frameandtether.com/open-plans/concealed-drawer-armchair",
       "relation": "isDocumentedBy",
       "scheme": "url"
     },
