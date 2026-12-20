@@ -1,0 +1,27 @@
+﻿Code,Part Name,Material & Spec,Size (mm),Qty,Notes
+A1,Corner Armrest Columns,EU 8080 Slot-8 Matte Black,560.0,4,"Tap bottom M8x25, drill Dia 14 outer / Dia 8.5 inner @ Z=28 & 240"
+A2-L,Front & Rear Lower Anti-Splay Rails,EU 4040 Slot-8 Matte Black,660.0,2,Z=24..64 (64 mm rug gap)
+A2-U,Front & Rear Upper Seat Crossbars,EU 4040 Slot-8 Matte Black,660.0,2,Z=236..276 (660x172 drawer portal)
+A2-MID,Center Transverse Seat-Deck Bearer,EU 4040 Slot-8 Matte Black,740.0,1,Rev 3.0: spans exact 740 mm between A3-U rails
+A2-BACK,Upper Rear Backrest Tie Beam,EU 4040 Slot-8 Matte Black,660.0,1,Z=536..576 inner 60 mm slot
+A3-L,Lower Side-Panel Rails (M8 Tapped),EU 4040 Matte Black,680.0,2,"Both ends tapped M8x25, outer 20 mm slot"
+A3-U,Upper Side-Panel Rails (M8 Tapped),EU 4040 Matte Black,680.0,2,"Both ends tapped M8x25, outer 20 mm slot"
+A4-SLD,Undermount Drawer-Slide Support Rails,EU 4040 Slot-8 Matte Black,680.0,2,Inner 60 mm slot Z=64..104 for concealed undermount slides
+A3-ARM,Twin-4040 Full-80mm Armrest Beams,EU 4040 Slot-8 Matte Black,680.0,4,"2 parallel/side, 4x Dia 7 vertical holes/side"
+B-STRUT,Concealed 104-deg Steel Backrest Uprights,6.0 mm Q355 Matte Black,310x115x6,2,"Concealed inside rear cushion contour, bolts to A1 & A2-BACK (8x M8x16)"
+FOOT-80,Stepped Black POM Plinth Feet,POM + 3mm NBR Pad,84x84x16,4,8x M8x25 CSK into A1 bottom bores
+PNL-SIDE,Matte-Black Side & Rear Infill,5mm Al-Composite + 5m EPDM,2x694x186 + 1x674x186,1,7 mm slot bite into A3/A2 rails
+W-DECK,Perforated seat deck,18mm Baltic Birch (24x Dia 25),658x756x18,1,Rev 3.0: bears on A2-UF/UR & A2-MID
+DRW-BOX,Concealed Stealth Drawer & Fascia,15mm Birch + 18mm Fascia,650.0x540x136,1,"Recessed bottom, 26 mm above box before optional lock, 654x166 fascia"
+ORG-5Z,5-Zone Removable Velvet Grid,9mm Birch + Black Velvet,602x508x115,1,Drop-in 5-zone organizer
+SLD-UM500,500mm Concealed Undermount Tip-On Slides,Full-Extension 45kg Undermount,500.0,1,1 pair. Component rating only. Verify clearances with slide manufacturer.
+LOCK-RFID,Optional concealed RFID lock,Hidden Cabinet RFID + 2 NFC,76x76x20,1,"Bolts under A2-UF, 6 mm clear above 136 mm box"
+UPH-SEAT,Progressive Burgundy Seat Cushion,HR45/35 + Oxblood Leather,656x740x174,1,"Top Z=450 mm, Velcro base"
+UPH-BACK,Dual-Chamber Reclined Backrest,18mm Birch + Burgundy Leather,652x420x170,1,6x M6 pronged nuts BEFORE foaming
+UPH-ARM,Saddle-Leather Armrest Top Caps,18mm Birch + 20mm 55D Foam,848x88x38,2,4x M6 pronged nuts ea BEFORE foaming
+F40,Internal 4040 Cast Gussets,Black Alu 2-Hole Slot-8,40x40x35,40,Hidden interior joints (80x M8x16)
+C40-DECK,Seat-Deck Mounting L-Cleats,Black Alu 40x40x20,40x40x20,8,8x M8x16 + 8x M6x20 into W-DECK
+EYE-STL,Concealed Forged Eye Bolts,304 SS DIN 580 + Nylon Washer,M8x16,4,"Stows in 180 mm rear vault, threads into A1 Z=100"
+H-M8-KIT,Structural M8 Fastener Kit,96x M8x16 + 8x M8x25 + 8x CSK,M8x16/25,112,96 for slots and 16 for tapped cores
+H-M6-SLD,Undermount Slide & Upholstery M6 Kit,8x M6x16 Flat-Head + 8x M6x20 + 2x M6x12 + 8x M6x55 + 6x M6x25 + 22 Pronged,M6 Complete,1,Rev 3.0: undermount slide bolts + 8x M6x20 deck screws
+N8-CHAIR,Elongated T-Nuts & PVC Trim,100 M8 (ord 110) + 10 M6 (15) + 10m PVC,Slot-8,110,Installed count. Purchase allowances shown separately.
